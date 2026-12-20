@@ -102,7 +102,7 @@ def page(title,description,body,prefix):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{ESC(title)} | Srivatsan Raveendran</title><meta name="description" content="{ESC(description,quote=True)}">
 <meta property="og:type" content="website"><meta property="og:title" content="{ESC(title,quote=True)}"><meta property="og:description" content="{ESC(description,quote=True)}">
-<link rel="stylesheet" href="{prefix}assets/style.css?v=20261220-4"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><script defer src="{prefix}assets/main.js?v=20261220-1"></script></head>
+<link rel="stylesheet" href="{prefix}assets/style.css?v=20261220-4"><link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml"><script defer src="{prefix}assets/main.js?v=20261220-5"></script></head>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <header class="header"><div class="nav-wrap"><a class="brand" href="{prefix}" aria-label="Home"><span class="monogram">SR<span>.</span></span><span class="brand-name">Srivatsan Raveendran</span></a><nav aria-label="Main navigation"><button id="menu" class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button><div class="nav-links" id="nav-links"><a href="{prefix}#research">Research</a><a href="{prefix}#projects">Projects</a><a href="{prefix}#experience">Experience</a><a href="{prefix}#recognition">Recognition</a><a href="{prefix}blog/" aria-current="page">Writing</a></div></nav><button type="button" class="theme-toggle" aria-label="Switch color theme"><span class="theme-symbol" aria-hidden="true">◐</span></button></div></header>
 {body}

@@ -4,18 +4,18 @@ const active = Boolean(endpoint && location.origin===publicOrigin);
 function privacyDisabled(){try{return navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1'||localStorage.getItem(OPT)==='1'}catch{return true}}
 function preferenceLabel(btn){btn.textContent=privacyDisabled()?'Analytics: disabled':'Opt out of analytics';btn.setAttribute('aria-pressed',String(privacyDisabled()));}
 function optOutControl(){
-  const footer=document.querySelector('.footer-bottom');
-  if(!footer)return;
-  const btn=document.createElement('button');btn.type='button';btn.id='portfolio-privacy';btn.style.cssText='background:transparent;border:0;color:inherit;text-decoration:underline;padding:0;font:inherit;cursor:pointer';preferenceLabel(btn);
+  const target=document.querySelector('#analytics-preferences');
+  if(!target)return;
+  const btn=document.createElement('button');btn.type='button';btn.id='portfolio-privacy';btn.className='button outline';preferenceLabel(btn);
   btn.addEventListener('click',()=>{
     if(navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1'){btn.textContent='Analytics disabled by browser privacy preference';return}
     try{if(localStorage.getItem(OPT)==='1'){localStorage.removeItem(OPT);preferenceLabel(btn);btn.textContent='Analytics enabled on next page visit'}else{localStorage.setItem(OPT,'1');localStorage.removeItem(ID);preferenceLabel(btn)}}catch{btn.textContent='Analytics disabled'}
   });
-  footer.appendChild(btn);
+  target.appendChild(btn);
 }
 optOutControl();
 function track(){
-  if(!active||privacyDisabled()||location.pathname.startsWith('/admin'))return;
+  if(!active||privacyDisabled()||location.pathname.startsWith('/admin')||/^\/privacy(?:\/|$)/.test(location.pathname))return;
   try{
     let id=localStorage.getItem(ID);
     if(!id){id=crypto.randomUUID();localStorage.setItem(ID,id)}
