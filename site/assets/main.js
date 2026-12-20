@@ -44,3 +44,6 @@
   }
   search?.addEventListener('input', filterPosts);tag?.addEventListener('change', filterPosts);
 })();
+
+// PORTFOLIO-ANALYTICS-LOADER
+(() => { const script = document.currentScript; if (script) import(new URL("analytics.js", script.src).href).catch(() => {}); })();

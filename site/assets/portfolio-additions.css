@@ -1,0 +1,10 @@
+.portfolio-contact{border-top:1px solid var(--line);display:grid;grid-template-columns:0.9fr 1.1fr;gap:50px;align-items:start}
+.portfolio-contact h2{margin-bottom:16px}.portfolio-contact-copy>p:not(.eyebrow){font-size:17px;line-height:1.65;max-width:430px;margin-bottom:16px}
+.portfolio-contact form{display:grid;gap:14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:24px;box-shadow:var(--shadow)}
+.portfolio-contact label{font-weight:600;color:var(--ink);font-size:14px}
+.portfolio-field{display:grid;gap:5px}.portfolio-contact input:not([type=checkbox]),.portfolio-contact textarea{width:100%;border:1px solid var(--line);border-radius:5px;padding:11px 13px;color:var(--ink);background:var(--bg);font:inherit;box-sizing:border-box}
+.portfolio-contact textarea{resize:vertical;min-height:125px}.portfolio-contact input:focus,.portfolio-contact textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.portfolio-consent{display:flex;align-items:flex-start;gap:8px;line-height:1.45}.portfolio-consent input{margin:3px 0 0;flex-shrink:0}.portfolio-honeypot{position:absolute;left:-10000px;height:1px;width:1px;overflow:hidden}
+.portfolio-contact button{justify-self:start}.portfolio-contact button:disabled{cursor:not-allowed;opacity:.55}.portfolio-contact #portfolio-contact-status{font-size:14px;min-height:1.5em}.portfolio-contact [data-state=error]{color:#b83a3a}.portfolio-contact [data-state=success]{color:var(--accent-ink)}
+.portfolio-contact .privacy-note{font-size:13px;line-height:1.6;color:var(--muted);margin-top:12px}
+@media(max-width:760px){.portfolio-contact{grid-template-columns:1fr;gap:20px}.portfolio-contact form{padding:19px}}
