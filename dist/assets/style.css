@@ -37,3 +37,25 @@
 .vortex-endpoints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .vortex-feature .feature-copy{align-self:center}
 @media(max-width:390px){.vortex-node{font-size:12px;padding:8px 5px}.vortex-endpoints{gap:6px}}
+
+/* Research writing: readable long-form typography and illustrated posts. */
+.article-wrap{width:min(780px,calc(100% - 48px))}
+.article-wrap h1{font-size:clamp(2.65rem,5vw,4.15rem);letter-spacing:-.045em;line-height:1.07;margin:24px 0 16px}
+.article-wrap .article-summary{font-size:clamp(1.12rem,2.1vw,1.38rem);line-height:1.55;color:var(--muted);margin:22px 0 35px}
+.article-body{padding-top:27px}
+.article-body p,.article-body li{font-size:18px;line-height:1.83;margin-bottom:19px}
+.article-body h2{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.55rem);line-height:1.19;letter-spacing:-.035em;margin:56px 0 19px}
+.article-body h3{font-family:var(--sans);font-size:1.3rem;margin:35px 0 13px}
+.article-body ul,.article-body ol{padding-left:26px}
+.article-body ol li{font-size:15px;line-height:1.6;color:var(--muted);margin-bottom:12px;overflow-wrap:anywhere}
+.article-body .article-figure{margin:34px 0 37px}
+.article-body .article-figure:first-child{margin-top:0}
+.article-figure img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid var(--line);background:#f1f5f1}
+.article-figure figcaption{font-size:13.5px;line-height:1.55;color:var(--muted);margin:11px 0 0;padding-left:13px;border-left:2px solid var(--accent)}
+.blog-entry.has-cover{display:grid;grid-template-columns:minmax(200px,30%) 1fr;align-items:center;gap:28px;padding:25px 0 30px}
+.blog-entry[hidden]{display:none}
+.blog-cover{display:block;background:var(--wash);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.blog-cover img{display:block;width:100%;height:auto}
+.blog-entry-copy h2{font-family:var(--serif);font-size:clamp(1.65rem,3vw,2.2rem);font-weight:400;letter-spacing:-.035em;line-height:1.15;margin:7px 0 12px}
+.blog-entry-copy .text-link{display:inline-block;margin-top:12px}
+@media(max-width:640px){.article-wrap{width:calc(100% - 36px)}.article-body p,.article-body li{font-size:16.5px;line-height:1.75}.article-body h2{margin-top:42px}.article-figure figcaption{font-size:12.5px}.blog-entry.has-cover{grid-template-columns:1fr;gap:17px}.blog-cover{max-width:480px}}
