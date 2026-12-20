@@ -1,4 +1,4 @@
-import {endpoint, publicOrigin} from './analytics-config.js';
+import {endpoint, publicOrigin} from './analytics-config.js?v=20261220-1';
 const ID='sr-portfolio-browser', OPT='sr-portfolio-analytics-optout';
 const active = Boolean(endpoint && location.origin===publicOrigin);
 function privacyDisabled(){try{return navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1'||localStorage.getItem(OPT)==='1'}catch{return true}}

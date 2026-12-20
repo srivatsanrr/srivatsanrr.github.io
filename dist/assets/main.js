@@ -46,4 +46,4 @@
 })();
 
 // PORTFOLIO-ANALYTICS-LOADER
-(() => { const script = document.currentScript; if (script) import(new URL("analytics.js", script.src).href).catch(() => {}); })();
+(() => { const script = document.currentScript; if (script) import(new URL("analytics.js?v=20261220-1", script.src).href).catch(() => {}); })();
